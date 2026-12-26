@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Feedstead</title>
+<link rel="stylesheet" href="style.css">
+<header><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#adf294"/><path d="M10 10h16M10 17h11M10 24h6" stroke="#132113" stroke-width="4"/><circle cx="25" cy="24" r="3" fill="#132113"/></svg>
+<h1>Feedstead</h1><small>v0.3</small></header>
+<main>
+<label><span>Theater mode<em>Alt + Shift + T · Fullscreen with Alt + Shift + F</em></span><input id="theater" type="checkbox" role="switch"></label>
+<label><span>One clip per scroll<em>Group quick wheel movements on For You.</em></span><input id="oneStep" type="checkbox" role="switch"></label>
+<label class="volume"><span>Remember volume <output for="level" id="percent"></output></span><input id="remember" type="checkbox" role="switch"></label>
+<input type="range" id="level" min="0" max="100" step="1" aria-label="Saved video volume">
+<details><summary>Playback and typing</summary>
+<label><span>Reduce background work<em>Skip distant cards and ambient effects.</em></span><input id="economy" type="checkbox" role="switch"></label>
+<label><span>Offer playback retry<em>Show Retry if playback stalls for 4 seconds.</em></span><input id="recovery" type="checkbox" role="switch"></label>
+<label><span>Protect typing<em>Keep Space from changing clips.</em></span><input id="typing" type="checkbox" role="switch"></label>
+<label><span>Quiet background clips<em>Pause offscreen videos when another plays.</em></span><input id="quiet" type="checkbox" role="switch"></label>
+<label><span>Show a play button<em>When the first For You clip stays paused.</em></span><input id="starter" type="checkbox" role="switch"></label>
+</details>
+<section>
+<h2>On this device <span id="count"></span></h2>
+<button id="pin">＋ Pin current clip</button>
+<p id="status" role="status">Save a link without liking the video.</p>
+<div id="list"></div>
+</section>
+</main>
+<footer>Independent tool for TikTok · No analytics</footer>
+<script src="common.js"></script>
+<script src="popup.js"></script>
+</html>

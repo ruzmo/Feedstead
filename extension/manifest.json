@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Feedstead for TikTok",
+  "version": "0.3.0",
+  "description": "Desktop playback controls, single-step scrolling, theater mode, volume preferences and local clip bookmarks for TikTok.",
+  "action": { "default_popup": "popup.html", "default_title": "Feedstead" },
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["https://www.tiktok.com/*"],
+    "exclude_matches": ["https://www.tiktok.com/login*", "https://www.tiktok.com/signup*", "https://www.tiktok.com/messages*"],
+    "js": ["common.js", "tools.js", "feed.js"],
+    "css": ["feed.css"],
+    "run_at": "document_start"
+  }]
+}

@@ -1,0 +1,28 @@
+/* Keep TikTok's own scroll container, caption layer and playback controls together. */
+html[data-feedstead-theater] main:has([data-e2e="anchoring-player-column"]) {
+  position:fixed !important; inset:0 !important; z-index:1000 !important;
+  margin:0 !important; padding:0 !important; width:100vw !important;
+  max-width:none !important; height:100dvh !important; background:#08090b !important;
+}
+html[data-feedstead-theater] [data-e2e="anchoring-player-column"] {
+  width:100% !important; max-width:none !important; height:100dvh !important;
+}
+html[data-feedstead-economy] [data-e2e="anchoring-ambient"],
+html[data-feedstead-theater] [data-e2e="anchoring-ambient"] {display:none !important}
+html[data-feedstead-economy] #column-list-container > article {
+  content-visibility:auto;
+  contain-intrinsic-block-size:auto 100vh;
+}
+[data-feedstead=dock] {
+  position:fixed;z-index:1002;top:26px;left:28px;display:flex;gap:4px;
+  padding:4px;background:rgba(18,21,22,.92);border:1px solid #ffffff35;
+  border-radius:14px;opacity:.55;transition:opacity .15s;
+}
+[data-feedstead=dock]:is(:hover,:focus-within){opacity:1}
+[data-feedstead=dock] button,button[data-feedstead=retry] {
+  display:block;font:600 14px/1.3 system-ui;color:#f7faf8;background:transparent;
+  padding:9px 13px;border:none;border-radius:10px;cursor:pointer;
+}
+[data-feedstead=dock] button:first-child,button[data-feedstead=retry] {background:#adf294;color:#142013}
+[data-feedstead=dock] button:last-child:hover{background:#373f40}
+button[data-feedstead=retry]{position:fixed;z-index:1003;bottom:16%;left:50%;transform:translateX(-50%);box-shadow:0 2px 12px #0005}

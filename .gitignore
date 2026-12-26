@@ -1,0 +1,12 @@
+# Local trial data and release archives
+results/early/
+results/extra/
+results/interrupted/
+results/pilot/
+results/screening/
+results/final/Chrome-0.3.0.json
+results/sustained/Brave-0.3.0.json
+*.zip
+*.log
+.env*
+node_modules/
